@@ -1,6 +1,6 @@
 [project]
-name = "PyViCare"
-version = "0.1.0"
+name = "pyvicare-bhamiltoncx"
+version = "2.68.0.dev1"
 description = "Library to communicate with the Viessmann ViCare API."
 authors = [{ name = "Simon Gillet", email = "mail+pyvicare@gillet.ninja" }]
 requires-python = ">=3.11"
